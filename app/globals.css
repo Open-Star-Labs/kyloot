@@ -937,3 +937,20 @@ a {
 .dark .dashboard-chat__input textarea{color:#F2F1ED}
 .dark .dashboard-chat__input button[type=submit]{background:#F2F1ED;color:#26251E}
 @media(max-width:639px){.dashboard-chat{height:calc(100dvh - 3.75rem)}.dashboard-chat__toolbar{min-height:56px}.dashboard-chat__messages ol{padding-top:24px;padding-bottom:24px}}
+
+
+/* Remaining console components: model cards, plan summary, key states, and mobile refinements. */
+.dashboard-page [aria-label="Default model"]>div{border-color:#DEDDD6;border-radius:8px;background:#FBFBF8;box-shadow:none;transition:border-color 160ms ease,box-shadow 160ms ease,transform 160ms ease}
+.dashboard-page [aria-label="Default model"]>div:hover{border-color:#C9C7BE;box-shadow:0 16px 34px -30px rgb(38 37 30 / 24%);transform:translateY(-1px)}
+.dashboard-page [aria-label="Default model"]>div:has(button[aria-checked=true]){border-color:#F54E00;box-shadow:0 0 0 2px rgb(245 78 0 / 8%)}
+.dashboard-page [aria-label="Filter by tier"] button{border-color:#DEDDD6;border-radius:999px;background:#FBFBF8;color:#77766F}
+.dashboard-page [aria-label="Filter by tier"] button[aria-pressed=true]{border-color:#26251E;background:#26251E;color:#F7F7F4}
+.dashboard-page section.bg-inverse{border:1px solid #3B3B34;border-radius:8px;background:#26251E;color:#F7F7F4}
+.dashboard-page section.bg-inverse h2,.dashboard-page section.bg-inverse p{color:inherit}
+.dashboard-page section.bg-inverse a{border-radius:6px}
+.dashboard-page [role=status]{border-color:rgb(245 78 0 / 25%);background:rgb(245 78 0 / 5%)}
+.dark .dashboard-page [aria-label="Default model"]>div{border-color:#3B3B34;background:#252520}
+.dark .dashboard-page [aria-label="Default model"]>div:has(button[aria-checked=true]){border-color:#FF6A35;box-shadow:0 0 0 2px rgb(255 106 53 / 9%)}
+.dark .dashboard-page [aria-label="Filter by tier"] button{border-color:#3B3B34;background:#252520;color:#A5A49B}
+.dark .dashboard-page [aria-label="Filter by tier"] button[aria-pressed=true]{border-color:#F2F1ED;background:#F2F1ED;color:#26251E}
+@media(max-width:767px){.dashboard-page [aria-label="Default model"]>div{padding:18px}.dashboard-page section.bg-inverse{padding:22px}}
