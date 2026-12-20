@@ -954,3 +954,58 @@ a {
 .dark .dashboard-page [aria-label="Filter by tier"] button{border-color:#3B3B34;background:#252520;color:#A5A49B}
 .dark .dashboard-page [aria-label="Filter by tier"] button[aria-pressed=true]{border-color:#F2F1ED;background:#F2F1ED;color:#26251E}
 @media(max-width:767px){.dashboard-page [aria-label="Default model"]>div{padding:18px}.dashboard-page section.bg-inverse{padding:22px}}
+
+
+/* Public platform sections: restrained Cursor-inspired cards and typography. */
+.site-section-heading{gap:12px}
+.site-section-heading>span{color:#E84900;font-size:10px;font-weight:600;letter-spacing:.18em}
+.site-section-heading h2{color:#26251E;font-size:clamp(27px,3vw,36px);font-weight:400;letter-spacing:-.04em;line-height:1.16}
+.site-section-heading p{max-width:560px;color:#77766F;font-size:14px;line-height:1.8}
+.site-features{background:#F2F1ED}
+.site-features__grid{gap:10px}
+.site-features__primary{border:1px solid #3B3A33;border-radius:8px;background:#26251E;color:#F7F7F4;box-shadow:none}
+.site-features__primary>div>span{border:1px solid rgb(245 78 0 / 22%);border-radius:7px;background:rgb(245 78 0 / 12%);color:#FF7845}
+.site-features__primary h3{font-size:clamp(20px,2.2vw,27px);font-weight:400;letter-spacing:-.03em}
+.site-features__primary p{color:#C5C3BA;opacity:1}
+.site-features__primary pre{border:1px solid rgb(247 247 244 / 13%);border-radius:7px;background:#1D1D19;padding:18px}
+.site-features__card{gap:14px;border:1px solid #DEDDD6;border-radius:8px;background:#FBFBF8;box-shadow:none;transition:border-color 160ms ease,transform 160ms ease}
+.site-features__card:hover{border-color:#C9C7BE;box-shadow:0 16px 34px -30px rgb(38 37 30 / 24%)}
+.site-features__card>span{border:1px solid #E5E3DC;border-radius:7px;background:#F2F1ED;color:#55544D}
+.site-features__card h3{color:#26251E;font-size:15px;font-weight:500;letter-spacing:-.015em}
+.site-features__card p{color:#77766F;font-size:13px;line-height:1.75}
+.site-models{background:#F7F7F4}
+.site-models__grid{gap:1px;border:1px solid #DEDDD6;border-radius:8px;background:#DEDDD6}
+.site-models__card{gap:18px;background:#FBFBF8;padding:22px;transition:background-color 160ms ease}
+.site-models__card:hover{background:#F2F1ED}
+.site-models__card h3{color:#26251E;font-size:14px;font-weight:500;letter-spacing:-.015em}
+.site-models__card>div:first-child>div p,.site-models__card>p{color:#77766F;font-size:12px}
+.site-models__tier{border-color:#DEDDD6;background:#F7F7F4;color:#77766F}
+.site-models__card dl{border-color:#E5E3DC}
+.site-models__card dt{color:#8B8A81}
+.site-models__card dd{color:#45443C}
+.site-models__compare{color:#45443C}
+.site-models__compare:hover{color:#E84900}
+.dark .site-section-heading h2{color:#F2F1ED}
+.dark .site-section-heading p{color:#A5A49B}
+.dark .site-features{background:#20201C}
+.dark .site-features__card{border-color:#3B3B34;background:#252520}
+.dark .site-features__card>span{border-color:#3B3B34;background:#30302A;color:#D0CFC6}
+.dark .site-features__card h3{color:#F2F1ED}
+.dark .site-features__card p{color:#A5A49B}
+.dark .site-models{background:#191916}
+.dark .site-models__grid{border-color:#3B3B34;background:#3B3B34}
+.dark .site-models__card{background:#252520}
+.dark .site-models__card:hover{background:#30302A}
+.dark .site-models__card h3,.dark .site-models__card dd{color:#F2F1ED}
+.dark .site-models__tier{border-color:#3B3B34;background:#20201C;color:#A5A49B}
+.dark .site-models__card dl{border-color:#3B3B34}
+.dark .site-models__compare{color:#D0CFC6}
+.dashboard-usage-chart [role=group]{border:1px solid #DEDDD6;border-radius:7px;background:#F2F1ED;padding:3px}
+.dashboard-usage-chart [role=group] button{border-radius:5px}
+.dashboard-usage-chart [role=group] button[aria-pressed=true]{background:#FBFBF8;color:#26251E;box-shadow:0 1px 2px rgb(38 37 30 / 8%)}
+.dashboard-usage-chart [role=group][aria-label="Date range"]{border:0;background:transparent;padding:0}
+.dashboard-usage-chart [role=group][aria-label="Date range"] button[aria-pressed=true]{background:#26251E;color:#F7F7F4}
+.dark .dashboard-usage-chart [role=group]{border-color:#3B3B34;background:#20201C}
+.dark .dashboard-usage-chart [role=group] button[aria-pressed=true]{background:#30302A;color:#F2F1ED}
+.dark .dashboard-usage-chart [role=group][aria-label="Date range"] button[aria-pressed=true]{background:#F2F1ED;color:#26251E}
+@media(max-width:639px){.site-features__card{padding:20px}.site-models__card{padding:18px}.site-section-heading{padding-inline:6px}}
