@@ -11,11 +11,11 @@ export function Hero() {
         className="bg-grid pointer-events-none absolute inset-0 opacity-25 [mask-image:radial-gradient(ellipse_at_70%_40%,black_10%,transparent_65%)]"
         aria-hidden="true"
       />
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 pt-14 pb-16 md:px-8 lg:grid-cols-[1.05fr_1fr] lg:gap-8 lg:pt-20 lg:pb-20">
-        <div className="flex flex-col items-start gap-6">
+      <div className="site-hero__inner relative mx-auto grid max-w-7xl items-center gap-10 px-5 pt-14 pb-16 md:px-8 lg:grid-cols-[1.05fr_1fr] lg:gap-8 lg:pt-20 lg:pb-20">
+        <div className="site-hero__copy flex flex-col items-start gap-6">
           <Link
             href="#models"
-            className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-border bg-card py-1 pr-3 pl-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
+            className="site-hero__eyebrow animate-fade-up inline-flex items-center gap-2 rounded-full border border-border bg-card py-1 pr-3 pl-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
           >
             <span className="rounded-full bg-highlight px-2 py-0.5 text-xs font-semibold text-highlight-foreground">
               New
@@ -39,7 +39,7 @@ export function Hero() {
             routing, real-time observability, and enterprise security your team doesn&apos;t have to build.
           </p>
 
-          <div className="animate-fade-up flex flex-wrap items-center gap-3" style={{ animationDelay: '240ms' }}>
+          <div className="site-hero__actions animate-fade-up flex flex-wrap items-center gap-3" style={{ animationDelay: '240ms' }}>
             <Link
               href="/signup"
               className="group inline-flex h-11 items-center gap-2 rounded-full bg-inverse px-5 text-sm font-medium text-inverse-foreground transition-all hover:-translate-y-0.5"
@@ -56,7 +56,7 @@ export function Hero() {
           </div>
 
           <dl
-            className="animate-fade-up mt-1 flex flex-wrap gap-x-7 gap-y-3 text-xs text-muted-foreground"
+            className="site-hero__signals animate-fade-up mt-1 flex flex-wrap gap-x-7 gap-y-3 text-xs text-muted-foreground"
             style={{ animationDelay: '320ms' }}
           >
             <div className="flex items-center gap-2">
@@ -77,7 +77,7 @@ export function Hero() {
           </dl>
         </div>
 
-        <div className="site-hero__visual relative mx-auto aspect-square w-full max-w-[520px] overflow-hidden">
+        <div className="site-hero__stage site-hero__visual relative mx-auto aspect-square w-full max-w-[520px] overflow-hidden">
           <NeuralOrb className="animate-fade-up opacity-80" />
 
           <div
@@ -110,7 +110,7 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="relative mx-auto max-w-7xl px-5 pb-14 md:px-8">
+      <div className="site-hero__providers relative mx-auto max-w-7xl px-5 pb-14 md:px-8">
         <p className="text-center text-[11px] font-medium tracking-[0.16em] text-muted-foreground uppercase">
           One API for models from
         </p>
