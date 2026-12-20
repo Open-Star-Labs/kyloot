@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { Logo } from '@/components/logo'
 
 const columns = [
-  { title: 'Product', links: ['Platform', 'Models', 'Pricing', 'Changelog'] },
+  { title: 'Product', links: ['Platform', 'Models', 'Changelog'] },
   { title: 'Developers', links: ['Documentation', 'API reference', 'SDKs', 'Status'] },
   { title: 'Company', links: ['About', 'Careers', 'Customers', 'Contact'] },
   { title: 'Legal', links: ['Privacy', 'Terms', 'Security', 'DPA'] },
