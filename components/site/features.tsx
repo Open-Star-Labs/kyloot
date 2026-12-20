@@ -63,7 +63,7 @@ export function Features() {
                 {' kyloot.chat({\n  model: '}
                 <span className="text-[#d6d3ca]">{"'auto'"}</span>
                 {',\n  optimize: '}
-                <span className="text-[#d6d3ca]'>{"'latency'"}</span>
+                <span className="text-[#d6d3ca]">{"'latency'"}</span>
                 {',\n  fallback: ['}
                 <span className="text-[#d6d3ca]'>{"'gpt-5.2'"}</span>
                 {', '}
