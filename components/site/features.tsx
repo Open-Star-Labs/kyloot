@@ -36,7 +36,7 @@ const features = [
 
 export function Features() {
   return (
-    <section id="features" className="scroll-mt-20 bg-surface py-24 md:py-32">
+    <section id="features" className="scroll-mt-20 bg-surface py-20 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
           eyebrow="Platform"
@@ -44,30 +44,30 @@ export function Features() {
           description="Everything between your app and the model — handled, measured, and secured."
         />
 
-        <div className="mt-16 grid gap-4 md:grid-cols-3">
-          <article className="group relative flex flex-col justify-between gap-8 overflow-hidden rounded-3xl bg-inverse p-8 text-inverse-foreground md:col-span-2 md:row-span-2">
+        <div className="mt-12 grid gap-3 md:grid-cols-3">
+          <article className="group relative flex flex-col justify-between gap-8 overflow-hidden rounded-xl bg-inverse p-7 text-inverse-foreground md:col-span-2 md:row-span-2">
             <div className="flex flex-col gap-3">
-              <span className="inline-flex size-11 items-center justify-center rounded-xl bg-primary text-primary-foreground">
+              <span className="inline-flex size-10 items-center justify-center rounded-lg bg-highlight text-highlight-foreground">
                 <GitBranch className="size-5" aria-hidden="true" />
               </span>
-              <h3 className="mt-3 text-2xl font-semibold md:text-3xl">{features[0].title}</h3>
-              <p className="max-w-md leading-relaxed opacity-70">{features[0].body}</p>
+              <h3 className="mt-2 text-xl font-semibold md:text-2xl">{features[0].title}</h3>
+              <p className="max-w-md text-sm leading-relaxed opacity-70">{features[0].body}</p>
             </div>
-            <pre className="overflow-x-auto rounded-2xl border border-current/10 bg-current/5 p-5 font-mono text-[13px] leading-relaxed">
+            <pre className="overflow-x-auto rounded-lg border border-current/10 bg-current/5 p-5 font-mono text-[12px] leading-relaxed">
               <code>
                 <span className="opacity-50">{'// One endpoint. Any model.'}</span>
                 {'\n'}
                 <span className="text-brand-orange">const</span>
                 {' res = '}
                 <span className="text-brand-orange">await</span>
-                {' arcline.chat({\n  model: '}
-                <span className="text-[#a98fff]">{"'auto'"}</span>
+                {' kyloot.chat({\n  model: '}
+                <span className="text-[#d6d3ca]">{"'auto'"}</span>
                 {',\n  optimize: '}
-                <span className="text-[#a98fff]">{"'latency'"}</span>
+                <span className="text-[#d6d3ca]'>{"'latency'"}</span>
                 {',\n  fallback: ['}
-                <span className="text-[#a98fff]">{"'gpt-5.2'"}</span>
+                <span className="text-[#d6d3ca]'>{"'gpt-5.2'"}</span>
                 {', '}
-                <span className="text-[#a98fff]">{"'gemini-3.5-flash'"}</span>
+                <span className="text-[#d6d3ca]'>{"'gemini-3.5-flash'"}</span>
                 {'],\n  messages,\n})'}
               </code>
             </pre>
@@ -76,12 +76,12 @@ export function Features() {
           {features.slice(1).map(({ icon: Icon, title, body }, i) => (
             <article
               key={title}
-              className={`group flex flex-col gap-3 rounded-3xl border border-border bg-card p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/5 ${i >= 2 ? 'md:col-span-1' : ''}`}
+              className={`group flex flex-col gap-3 rounded-xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-foreground/5 ${i >= 2 ? 'md:col-span-1' : ''}`}
             >
-              <span className="inline-flex size-10 items-center justify-center rounded-xl bg-accent text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+              <span className="inline-flex size-9 items-center justify-center rounded-lg bg-secondary text-foreground transition-colors group-hover:bg-highlight group-hover:text-highlight-foreground">
                 <Icon className="size-5" aria-hidden="true" />
               </span>
-              <h3 className="mt-2 text-lg font-semibold">{title}</h3>
+              <h3 className="mt-1 text-base font-semibold">{title}</h3>
               <p className="text-sm leading-relaxed text-muted-foreground">{body}</p>
             </article>
           ))}

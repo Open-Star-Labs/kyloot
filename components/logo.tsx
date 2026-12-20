@@ -1,19 +1,18 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { cn } from '@/lib/utils'
 
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" aria-hidden="true" className={cn('size-7', className)}>
-      <rect width="32" height="32" rx="9" fill="#6941F5" />
-      <path
-        d="M8 22.5C10.2 14.8 13.4 9.5 16 9.5s5.8 5.3 8 13"
-        fill="none"
-        stroke="#FFFFFF"
-        strokeWidth="2.6"
-        strokeLinecap="round"
+    <span className={cn('relative inline-block size-7 shrink-0 overflow-hidden rounded-lg bg-white', className)}>
+      <Image
+        src="/brand/kylot-horizontal-color-2048.png"
+        alt=""
+        fill
+        sizes="28px"
+        className="object-cover object-left"
       />
-      <circle cx="16" cy="18.5" r="2.4" fill="#FF8A35" />
-    </svg>
+    </span>
   )
 }
 
@@ -21,10 +20,19 @@ export function Logo({ className, href = '/' }: { className?: string; href?: str
   return (
     <Link
       href={href}
-      className={cn('inline-flex items-center gap-2.5 font-heading text-lg font-semibold tracking-tight', className)}
+      aria-label="Kyloot home"
+      className={cn('inline-flex items-center rounded-lg bg-white px-2 py-1', className)}
     >
-      <LogoMark />
-      <span>Arcline</span>
+      <span className="relative block h-7 w-[132px] shrink-0 sm:w-[146px]">
+        <Image
+          src="/brand/kylot-horizontal-color-2048.png"
+          alt="Kyloot"
+          fill
+          priority
+          sizes="(max-width: 640px) 132px, 146px"
+          className="object-contain"
+        />
+      </span>
     </Link>
   )
 }

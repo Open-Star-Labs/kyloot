@@ -41,7 +41,7 @@ export function Pricing() {
   const [annual, setAnnual] = useState(true)
 
   return (
-    <section id="pricing" className="scroll-mt-20 bg-surface py-24 md:py-32">
+    <section id="pricing" className="scroll-mt-20 bg-surface py-20 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
           eyebrow="Pricing"
@@ -49,7 +49,7 @@ export function Pricing() {
           description="Start free. Upgrade when you go to production. Pay provider rates with no markup on Enterprise."
         />
 
-        <div className="mt-10 flex justify-center">
+        <div className="mt-9 flex justify-center">
           <div className="inline-flex items-center rounded-full border border-border bg-card p-1" role="group" aria-label="Billing period">
             {[
               { label: 'Monthly', value: false },
@@ -62,7 +62,7 @@ export function Pricing() {
                 aria-pressed={annual === o.value}
                 className={cn(
                   'inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-medium transition-all',
-                  annual === o.value ? 'bg-inverse text-inverse-foreground shadow' : 'text-muted-foreground hover:text-foreground',
+                  annual === o.value ? 'bg-inverse text-inverse-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground',
                 )}
               >
                 {o.label}
@@ -72,21 +72,21 @@ export function Pricing() {
           </div>
         </div>
 
-        <div className="mt-12 grid items-stretch gap-4 lg:grid-cols-3">
+        <div className="mt-10 grid items-stretch gap-3 lg:grid-cols-3">
           {plans.map((plan) => {
             const price = plan.monthly === null ? null : annual ? Math.round(plan.monthly * 0.8) : plan.monthly
             return (
               <article
                 key={plan.name}
                 className={cn(
-                  'relative flex flex-col gap-8 rounded-3xl p-8 transition-transform duration-300 hover:-translate-y-1',
+                  'relative flex flex-col gap-7 rounded-xl p-7 transition-transform duration-300 hover:-translate-y-0.5',
                   plan.featured
-                    ? 'bg-inverse text-inverse-foreground shadow-2xl shadow-primary/25 lg:-my-4 lg:py-12'
+                    ? 'bg-inverse text-inverse-foreground shadow-xl shadow-foreground/10 lg:-my-3 lg:py-10'
                     : 'border border-border bg-card',
                 )}
               >
                 {plan.featured && (
-                  <span className="absolute top-6 right-6 rounded-full bg-primary px-3 py-1 text-xs font-medium text-primary-foreground">
+                  <span className="absolute top-5 right-5 rounded-full bg-highlight px-3 py-1 text-xs font-medium text-highlight-foreground">
                     Most popular
                   </span>
                 )}
@@ -107,7 +107,7 @@ export function Pricing() {
                   className={cn(
                     'inline-flex h-11 items-center justify-center rounded-full text-sm font-medium transition-all',
                     plan.featured
-                      ? 'bg-primary text-primary-foreground hover:brightness-110'
+                      ? 'bg-highlight text-highlight-foreground hover:brightness-110'
                       : 'border border-border hover:bg-accent',
                   )}
                 >
@@ -119,7 +119,7 @@ export function Pricing() {
                       <span
                         className={cn(
                           'inline-flex size-5 shrink-0 items-center justify-center rounded-full',
-                          plan.featured ? 'bg-highlight text-highlight-foreground' : 'bg-accent text-primary',
+                          plan.featured ? 'bg-highlight text-highlight-foreground' : 'bg-secondary text-foreground',
                         )}
                       >
                         <Check className="size-3" aria-hidden="true" />

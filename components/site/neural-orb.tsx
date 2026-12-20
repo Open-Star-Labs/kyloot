@@ -8,9 +8,9 @@ type Pulse = { edge: number; t: number; speed: number }
 
 const POINT_COUNT = 180
 const NEIGHBOR_DISTANCE = 0.36
-const PURPLE = [105, 65, 245]
-const LAVENDER = [190, 172, 255]
-const ORANGE = [255, 138, 53]
+const INK = [65, 64, 56]
+const STONE = [168, 166, 155]
+const ORANGE = [245, 78, 0]
 
 function fibonacciSphere(n: number): Point[] {
   const pts: Point[] = []
@@ -103,9 +103,9 @@ export function NeuralOrb({ className }: { className?: string }) {
       })
 
       const glow = ctx.createRadialGradient(cx, cy, radius * 0.1, cx, cy, radius * 1.3)
-      glow.addColorStop(0, rgba(PURPLE, 0.22))
-      glow.addColorStop(0.6, rgba(PURPLE, 0.06))
-      glow.addColorStop(1, rgba(PURPLE, 0))
+      glow.addColorStop(0, rgba(STONE, 0.2))
+      glow.addColorStop(0.6, rgba(STONE, 0.06))
+      glow.addColorStop(1, rgba(STONE, 0))
       ctx.fillStyle = glow
       ctx.fillRect(0, 0, width, height)
 
@@ -114,7 +114,7 @@ export function NeuralOrb({ className }: { className?: string }) {
         const a = projected[i]
         const b = projected[j]
         const depth = (a.z + b.z + 2) / 4
-        ctx.strokeStyle = rgba(LAVENDER, 0.05 + depth * 0.28)
+        ctx.strokeStyle = rgba(STONE, 0.06 + depth * 0.25)
         ctx.beginPath()
         ctx.moveTo(a.x, a.y)
         ctx.lineTo(b.x, b.y)
@@ -123,7 +123,7 @@ export function NeuralOrb({ className }: { className?: string }) {
 
       for (const p of projected) {
         const depth = (p.z + 1) / 2
-        ctx.fillStyle = rgba(depth > 0.55 ? LAVENDER : PURPLE, 0.35 + depth * 0.65)
+        ctx.fillStyle = rgba(depth > 0.55 ? STONE : INK, 0.3 + depth * 0.6)
         ctx.beginPath()
         ctx.arc(p.x, p.y, 0.8 + depth * 1.9, 0, Math.PI * 2)
         ctx.fill()

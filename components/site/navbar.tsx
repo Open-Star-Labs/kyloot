@@ -28,11 +28,11 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 transition-all duration-300',
-        scrolled ? 'border-b border-border bg-background/80 backdrop-blur-xl' : 'border-b border-transparent',
+        'site-navbar sticky top-0 z-50 transition-all duration-300',
+        scrolled ? 'border-b border-border' : 'border-b border-transparent',
       )}
     >
-      <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:px-8" aria-label="Main">
+      <nav className="mx-auto flex h-[68px] max-w-7xl items-center justify-between px-5 md:px-8" aria-label="Main">
         <Logo />
 
         <ul className="hidden items-center gap-1 md:flex">
@@ -42,7 +42,7 @@ export function Navbar() {
                 href={href}
                 className="group inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
               >
-                <Icon className="size-4 text-primary/70 transition-colors group-hover:text-primary" aria-hidden="true" />
+                <Icon className="size-4 text-foreground/45 transition-colors group-hover:text-highlight" aria-hidden="true" />
                 {label}
               </Link>
             </li>
@@ -91,7 +91,7 @@ export function Navbar() {
                   onClick={() => setOpen(false)}
                   className="flex items-center gap-3 rounded-xl px-3 py-3 text-base text-foreground hover:bg-accent"
                 >
-                  <Icon className="size-5 text-primary" aria-hidden="true" />
+                  <Icon className="size-5 text-foreground/60" aria-hidden="true" />
                   {label}
                 </Link>
               </li>
@@ -103,7 +103,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/signup"
-              className="rounded-full bg-primary px-4 py-3 text-center text-sm font-medium text-primary-foreground"
+              className="rounded-full bg-inverse px-4 py-3 text-center text-sm font-medium text-inverse-foreground"
             >
               Get started
             </Link>

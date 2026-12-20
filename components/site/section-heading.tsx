@@ -12,10 +12,10 @@ export function SectionHeading({
   className?: string
 }) {
   return (
-    <div className={cn('mx-auto flex max-w-2xl flex-col items-center gap-4 text-center', className)}>
-      <span className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">{eyebrow}</span>
-      <h2 className="text-4xl leading-tight font-semibold text-balance md:text-5xl">{title}</h2>
-      {description && <p className="text-lg leading-relaxed text-pretty text-muted-foreground">{description}</p>}
+    <div className={cn('mx-auto flex max-w-2xl flex-col items-center gap-3 text-center', className)}>
+      <span className="text-[11px] font-semibold tracking-[0.16em] text-highlight uppercase">{eyebrow}</span>
+      <h2 className="text-[28px] leading-[1.2] font-semibold text-balance md:text-[34px]">{title}</h2>
+      {description && <p className="text-[15px] leading-[1.75] text-pretty text-muted-foreground">{description}</p>}
     </div>
   )
 }

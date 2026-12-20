@@ -6,17 +6,17 @@ import { SectionHeading } from './section-heading'
 
 export function ModelsShowcase() {
   return (
-    <section id="models" className="scroll-mt-20 py-24 md:py-32">
+    <section id="models" className="scroll-mt-20 py-20 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
           eyebrow="Models"
           title="The frontier, on tap"
-          description="Switch between leading models with a single parameter. New releases land on Arcline the day they ship."
+          description="Switch between leading models with a single parameter. New releases land on Kyloot the day they ship."
         />
 
-        <ul className="mt-16 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-12 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {MODELS.map((m) => (
-            <li key={m.id} className="group flex flex-col gap-5 bg-card p-7 transition-colors hover:bg-surface">
+            <li key={m.id} className="group flex flex-col gap-5 bg-card p-6 transition-colors hover:bg-surface">
               <div className="flex items-start justify-between gap-4">
                 <div className="flex items-center gap-3">
                   <ProviderMark provider={m.provider} />
@@ -37,25 +37,21 @@ export function ModelsShowcase() {
                 </div>
                 <div className="flex flex-col gap-1.5">
                   <dt className="text-muted-foreground">Speed</dt>
-                  <dd>
-                    <Meter value={m.speed} label="Speed" />
-                  </dd>
+                  <dd><Meter value={m.speed} label="Speed" /></dd>
                 </div>
                 <div className="flex flex-col gap-1.5">
                   <dt className="text-muted-foreground">Intelligence</dt>
-                  <dd>
-                    <Meter value={m.intelligence} label="Intelligence" />
-                  </dd>
+                  <dd><Meter value={m.intelligence} label="Intelligence" /></dd>
                 </div>
               </dl>
             </li>
           ))}
         </ul>
 
-        <div className="mt-10 flex justify-center">
+        <div className="mt-8 flex justify-center">
           <Link
             href="/dashboard/models"
-            className="group inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline"
+            className="group inline-flex items-center gap-1.5 text-sm font-medium text-foreground hover:text-highlight hover:underline"
           >
             Compare all models in the console
             <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
