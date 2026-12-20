@@ -74,7 +74,7 @@ export function UsageChart({
   )
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="dashboard-usage-chart flex flex-col gap-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="inline-flex rounded-lg bg-accent p-1" role="group" aria-label="Metric">
           {METRICS.filter((m) => metrics.includes(m.key)).map((m) => (
