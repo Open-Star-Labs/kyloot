@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRight, BookOpen, Boxes, CreditCard, Menu, Sparkles, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Boxes, Menu, Sparkles, X } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { Logo } from '@/components/logo'
@@ -10,7 +10,6 @@ import { cn } from '@/lib/utils'
 const links = [
   { href: '#features', label: 'Platform', icon: Sparkles },
   { href: '#models', label: 'Models', icon: Boxes },
-  { href: '#pricing', label: 'Pricing', icon: CreditCard },
   { href: '/dashboard/api', label: 'Docs', icon: BookOpen },
 ]
 
