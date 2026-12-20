@@ -6,17 +6,17 @@ import { SectionHeading } from './section-heading'
 
 export function ModelsShowcase() {
   return (
-    <section id="models" className="scroll-mt-20 py-20 md:py-24">
-      <div className="mx-auto max-w-7xl px-5 md:px-8">
+    <section id="models" className="site-models scroll-mt-20 py-20 md:py-24">
+      <div className="site-models__inner mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
           eyebrow="Models"
           title="The frontier, on tap"
           description="Switch between leading models with a single parameter. New releases land on Kyloot the day they ship."
         />
 
-        <ul className="mt-12 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="site-models__grid mt-12 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {MODELS.map((m) => (
-            <li key={m.id} className="group flex flex-col gap-5 bg-card p-6 transition-colors hover:bg-surface">
+            <li key={m.id} className="site-models__card group flex flex-col gap-5 bg-card p-6 transition-colors hover:bg-surface">
               <div className="flex items-start justify-between gap-4">
                 <div className="flex items-center gap-3">
                   <ProviderMark provider={m.provider} />
@@ -25,7 +25,7 @@ export function ModelsShowcase() {
                     <p className="text-sm text-muted-foreground">{m.provider}</p>
                   </div>
                 </div>
-                <span className="rounded-full border border-border px-2.5 py-1 text-xs text-muted-foreground">
+                <span className="site-models__tier rounded-full border border-border px-2.5 py-1 text-xs text-muted-foreground">
                   {m.tier}
                 </span>
               </div>
@@ -48,10 +48,10 @@ export function ModelsShowcase() {
           ))}
         </ul>
 
-        <div className="mt-8 flex justify-center">
+        <div className="site-models__footer mt-8 flex justify-center">
           <Link
             href="/dashboard/models"
-            className="group inline-flex items-center gap-1.5 text-sm font-medium text-foreground hover:text-highlight hover:underline"
+            className="site-models__compare group inline-flex items-center gap-1.5 text-sm font-medium text-foreground hover:text-highlight hover:underline"
           >
             Compare all models in the console
             <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
