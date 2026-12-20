@@ -32,10 +32,10 @@ export function Navbar() {
         scrolled ? 'border-b border-border' : 'border-b border-transparent',
       )}
     >
-      <nav className="mx-auto flex h-[68px] max-w-7xl items-center justify-between px-5 md:px-8" aria-label="Main">
+      <nav className="site-navbar__inner mx-auto flex h-[68px] max-w-7xl items-center justify-between px-5 md:px-8" aria-label="Main">
         <Logo />
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="site-navbar__links hidden items-center gap-1 md:flex">
           {links.map(({ href, label, icon: Icon }) => (
             <li key={label}>
               <Link
@@ -49,7 +49,7 @@ export function Navbar() {
           ))}
         </ul>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="site-navbar__actions hidden items-center gap-2 md:flex">
           <ThemeToggle />
           <Link
             href="/login"
