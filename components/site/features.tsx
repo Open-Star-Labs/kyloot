@@ -65,9 +65,9 @@ export function Features() {
                 {',\n  optimize: '}
                 <span className="text-[#d6d3ca]">{"'latency'"}</span>
                 {',\n  fallback: ['}
-                <span className="text-[#d6d3ca]'>{"'gpt-5.2'"}</span>
+                <span className="text-[#d6d3ca]">{"'gpt-5.2'"}</span>
                 {', '}
-                <span className="text-[#d6d3ca]'>{"'gemini-3.5-flash'"}</span>
+                <span className="text-[#d6d3ca]">{"'gemini-3.5-flash'"}</span>
                 {'],\n  messages,\n})'}
               </code>
             </pre>
