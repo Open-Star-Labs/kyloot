@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRight, BookOpen, Boxes, Menu, Sparkles, X } from 'lucide-react'
+import { ArrowRight, BookOpen, Boxes, Menu, MessageCircle, Sparkles, X } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { Logo } from '@/components/logo'
@@ -8,6 +8,7 @@ import { ThemeToggle } from '@/components/theme-toggle'
 import { cn } from '@/lib/utils'
 
 const links = [
+  { href: '/dashboard/chat', label: 'Chat', icon: MessageCircle },
   { href: '#features', label: 'Platform', icon: Sparkles },
   { href: '#models', label: 'Models', icon: Boxes },
   { href: '/dashboard/api', label: 'Docs', icon: BookOpen },
@@ -39,9 +40,14 @@ export function Navbar() {
             <li key={label}>
               <Link
                 href={href}
-                className="group inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                className={cn(
+                  'group inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-sm transition-colors',
+                  label === 'Chat'
+                    ? 'bg-accent text-foreground font-medium'
+                    : 'text-muted-foreground hover:bg-accent hover:text-foreground',
+                )}
               >
-                <Icon className="size-4 text-foreground/45 transition-colors group-hover:text-highlight" aria-hidden="true" />
+                <Icon className={cn('size-4 transition-colors', label === 'Chat' ? 'text-highlight' : 'text-foreground/45 group-hover:text-highlight')} aria-hidden="true" />
                 {label}
               </Link>
             </li>
@@ -88,9 +94,12 @@ export function Navbar() {
                 <Link
                   href={href}
                   onClick={() => setOpen(false)}
-                  className="flex items-center gap-3 rounded-xl px-3 py-3 text-base text-foreground hover:bg-accent"
+                  className={cn(
+                    'flex items-center gap-3 rounded-xl px-3 py-3 text-base hover:bg-accent',
+                    label === 'Chat' ? 'bg-accent font-medium text-foreground' : 'text-foreground',
+                  )}
                 >
-                  <Icon className="size-5 text-foreground/60" aria-hidden="true" />
+                  <Icon className={cn('size-5', label === 'Chat' ? 'text-highlight' : 'text-foreground/60')} aria-hidden="true" />
                   {label}
                 </Link>
               </li>

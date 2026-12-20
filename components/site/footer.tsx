@@ -79,6 +79,7 @@ export function Footer() {
         </div>
 
         <div className="site-footer__parent mt-8 flex flex-col items-center justify-center gap-3 pt-8 text-center">
+          <span className="site-footer__product-name text-2xl font-medium tracking-tight text-foreground">Kyloot</span>
           <span className="text-[10px] font-medium tracking-[0.18em] text-muted-foreground uppercase">A company by</span>
           <div className="site-footer__parent-logo relative h-[92px] w-[164px] sm:h-[108px] sm:w-[192px]">
             <Image
