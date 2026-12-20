@@ -40,8 +40,8 @@ export function ChatPanel({ initialModel }: { initialModel?: string }) {
   }
 
   return (
-    <div className="flex h-[calc(100dvh-4rem)] flex-col">
-      <div className="flex items-center justify-between gap-3 border-b border-border px-4 py-3 md:px-8">
+    <div className="dashboard-chat flex h-[calc(100dvh-4rem)] flex-col">
+      <div className="dashboard-chat__toolbar flex items-center justify-between gap-3 border-b border-border px-4 py-3 md:px-8">
         <label className="relative inline-flex items-center">
           <span className="sr-only">Model</span>
           <Sparkles className="pointer-events-none absolute left-3 size-4 text-primary" aria-hidden="true" />
@@ -70,7 +70,7 @@ export function ChatPanel({ initialModel }: { initialModel?: string }) {
         )}
       </div>
 
-      <div ref={scrollRef} className="flex-1 overflow-y-auto" aria-live="polite">
+      <div ref={scrollRef} className="dashboard-chat__messages flex-1 overflow-y-auto" aria-live="polite">
         {messages.length === 0 ? (
           <div className="mx-auto flex h-full max-w-2xl flex-col items-center justify-center gap-8 px-4 py-10 text-center">
             <div className="flex flex-col items-center gap-4">
@@ -131,13 +131,13 @@ export function ChatPanel({ initialModel }: { initialModel?: string }) {
         )}
       </div>
 
-      <div className="border-t border-border bg-background px-4 py-4 md:px-8">
+      <div className="dashboard-chat__composer border-t border-border bg-background px-4 py-4 md:px-8">
         <form
           onSubmit={(e) => {
             e.preventDefault()
             submit(input)
           }}
-          className="mx-auto flex max-w-3xl items-end gap-2 rounded-2xl border border-input bg-card p-2 shadow-sm transition-shadow focus-within:border-primary focus-within:ring-4 focus-within:ring-primary/15"
+          className="dashboard-chat__input mx-auto flex max-w-3xl items-end gap-2 rounded-2xl border border-input bg-card p-2 shadow-sm transition-shadow focus-within:border-primary focus-within:ring-4 focus-within:ring-primary/15"
         >
           <label htmlFor="chat-input" className="sr-only">
             Message

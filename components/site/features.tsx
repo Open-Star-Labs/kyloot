@@ -36,16 +36,16 @@ const features = [
 
 export function Features() {
   return (
-    <section id="features" className="scroll-mt-20 bg-surface py-20 md:py-24">
-      <div className="mx-auto max-w-7xl px-5 md:px-8">
+    <section id="features" className="site-features scroll-mt-20 bg-surface py-20 md:py-24">
+      <div className="site-features__inner mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
           eyebrow="Platform"
           title="The infrastructure layer your AI products deserve"
           description="Everything between your app and the model — handled, measured, and secured."
         />
 
-        <div className="mt-12 grid gap-3 md:grid-cols-3">
-          <article className="group relative flex flex-col justify-between gap-8 overflow-hidden rounded-xl bg-inverse p-7 text-inverse-foreground md:col-span-2 md:row-span-2">
+        <div className="site-features__grid mt-12 grid gap-3 md:grid-cols-3">
+          <article className="site-features__primary group relative flex flex-col justify-between gap-8 overflow-hidden rounded-xl bg-inverse p-7 text-inverse-foreground md:col-span-2 md:row-span-2">
             <div className="flex flex-col gap-3">
               <span className="inline-flex size-10 items-center justify-center rounded-lg bg-highlight text-highlight-foreground">
                 <GitBranch className="size-5" aria-hidden="true" />
@@ -76,7 +76,7 @@ export function Features() {
           {features.slice(1).map(({ icon: Icon, title, body }, i) => (
             <article
               key={title}
-              className={`group flex flex-col gap-3 rounded-xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-foreground/5 ${i >= 2 ? 'md:col-span-1' : ''}`}
+              className={`site-features__card group flex flex-col gap-3 rounded-xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-foreground/5 ${i >= 2 ? 'md:col-span-1' : ''}`}
             >
               <span className="inline-flex size-9 items-center justify-center rounded-lg bg-secondary text-foreground transition-colors group-hover:bg-highlight group-hover:text-highlight-foreground">
                 <Icon className="size-5" aria-hidden="true" />

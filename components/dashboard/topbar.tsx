@@ -24,7 +24,7 @@ export function Topbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-border bg-background/80 px-4 backdrop-blur-xl md:px-8">
+      <header className="dashboard-topbar sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-border bg-background/80 px-4 backdrop-blur-xl md:px-8">
         <button
           type="button"
           onClick={() => setOpen(true)}
@@ -88,7 +88,7 @@ export function Topbar() {
             onClick={() => setOpen(false)}
             aria-label="Close navigation"
           />
-          <div className="animate-in slide-in-from-left relative flex h-full w-72 flex-col bg-sidebar shadow-2xl duration-300">
+          <div className="dashboard-mobile-nav animate-in slide-in-from-left relative flex h-full w-72 flex-col bg-sidebar shadow-2xl duration-300">
             <div className="flex h-16 items-center justify-between px-5">
               <Logo />
               <button

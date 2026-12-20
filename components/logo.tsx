@@ -21,18 +21,9 @@ export function Logo({ className, href = '/' }: { className?: string; href?: str
     <Link
       href={href}
       aria-label="Kyloot home"
-      className={cn('inline-flex items-center rounded-lg bg-white px-2 py-1', className)}
+      className={cn('inline-flex size-9 shrink-0 items-center justify-center rounded-lg bg-white p-1', className)}
     >
-      <span className="relative block h-7 w-[132px] shrink-0 sm:w-[146px]">
-        <Image
-          src="/brand/kylot-horizontal-color-2048.png"
-          alt="Kyloot"
-          fill
-          priority
-          sizes="(max-width: 640px) 132px, 146px"
-          className="object-contain"
-        />
-      </span>
+      <LogoMark className="size-7" />
     </Link>
   )
 }

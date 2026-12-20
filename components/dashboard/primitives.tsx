@@ -2,7 +2,7 @@ import type { LucideIcon } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 export function PageContainer({ children, className }: { children: React.ReactNode; className?: string }) {
-  return <div className={cn('mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 py-8 md:px-8 md:py-10', className)}>{children}</div>
+  return <div className={cn('dashboard-page mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 py-8 md:px-8 md:py-10', className)}>{children}</div>
 }
 
 export function PageHeader({
@@ -15,7 +15,7 @@ export function PageHeader({
   actions?: React.ReactNode
 }) {
   return (
-    <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+    <div className="dashboard-page-header flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div className="flex flex-col gap-1.5">
         <h1 className="text-2xl font-semibold md:text-3xl">{title}</h1>
         {description && <p className="max-w-2xl leading-relaxed text-muted-foreground">{description}</p>}
@@ -39,7 +39,7 @@ export function Panel({
   className?: string
 }) {
   return (
-    <section className={cn('flex flex-col rounded-2xl border border-border bg-card', className)}>
+    <section className={cn('dashboard-panel flex flex-col rounded-2xl border border-border bg-card', className)}>
       {(title || action) && (
         <div className="flex items-start justify-between gap-4 border-b border-border px-5 py-4 md:px-6">
           <div className="flex flex-col gap-0.5">
@@ -68,7 +68,7 @@ export function StatCard({
   positive?: boolean
 }) {
   return (
-    <div className="group flex flex-col gap-4 rounded-2xl border border-border bg-card p-5 transition-shadow hover:shadow-lg hover:shadow-primary/5">
+    <div className="dashboard-stat group flex flex-col gap-4 rounded-2xl border border-border bg-card p-5 transition-shadow hover:shadow-lg hover:shadow-primary/5">
       <div className="flex items-center justify-between">
         <p className="text-sm text-muted-foreground">{label}</p>
         <span className="inline-flex size-8 items-center justify-center rounded-lg bg-accent text-primary">
