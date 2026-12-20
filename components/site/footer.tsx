@@ -12,9 +12,9 @@ const columns = [
 
 export function Footer() {
   return (
-    <footer className="bg-background">
+    <footer className="site-footer bg-background">
       <div className="mx-auto max-w-7xl px-5 py-16 md:px-8">
-        <div className="relative overflow-hidden rounded-xl bg-inverse px-7 py-10 text-inverse-foreground md:px-12 md:py-12">
+        <div className="site-footer__cta relative overflow-hidden rounded-xl bg-inverse px-7 py-10 text-inverse-foreground md:px-12 md:py-12">
           <div className="bg-grid absolute inset-0 opacity-10 [mask-image:linear-gradient(to_left,black,transparent)]" aria-hidden="true" />
           <div className="relative flex flex-col items-start justify-between gap-7 md:flex-row md:items-center">
             <div className="flex max-w-xl flex-col gap-3">
@@ -31,8 +31,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 grid gap-10 md:grid-cols-[1.4fr_repeat(4,1fr)]">
-          <div className="flex flex-col gap-4">
+        <div className="site-footer__grid mt-16 grid gap-10 md:grid-cols-[1.4fr_repeat(4,1fr)]">
+          <div className="site-footer__brand flex flex-col gap-4">
             <Logo />
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
               The control plane for production AI. Built in Berlin, San Francisco, and Montréal.
@@ -55,7 +55,7 @@ export function Footer() {
             </div>
           </div>
           {columns.map((col) => (
-            <div key={col.title} className="flex flex-col gap-4">
+            <div key={col.title} className="site-footer__column flex flex-col gap-4">
               <h3 className="font-sans text-sm font-semibold tracking-normal">{col.title}</h3>
               <ul className="flex flex-col gap-3">
                 {col.links.map((l) => (
@@ -70,7 +70,7 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-border pt-7 text-sm text-muted-foreground md:flex-row md:items-center">
+        <div className="site-footer__meta mt-14 flex flex-col items-start justify-between gap-4 border-t border-border pt-7 text-sm text-muted-foreground md:flex-row md:items-center">
           <p>© 2026 Kyloot. All rights reserved.</p>
           <p className="inline-flex items-center gap-2">
             <span className="size-2 rounded-full bg-highlight" aria-hidden="true" />
